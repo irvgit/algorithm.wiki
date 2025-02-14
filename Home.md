@@ -4,7 +4,7 @@ Welcome to the algorithm wiki!
 # About
 algorithm is an algorithm library extending and uniforming the standard library's algorithm collection, providing consistency and completeness.
 
-This library implements (or at least soon will) all algorithms missing from the standard library.
+This library implements (or at least soon will) all core algorithms missing from the standard library.
 
 This library is:
 
@@ -18,11 +18,11 @@ This library is:
 
 # Motivation
  
-In C++ (as of C++23), we have copy_if, but no move_if.
+In C++ (as of C++23), there is copy_if, but no move_if.
 
-We have find_first/last, but no search_first/last, nor replace_first/last
+There is find_first/last, but no search_first/last, nor replace_first/last
 
-We have find_first/last_of, but no search_first/last_of, nor replace_first/last_of.
+There is find_first/last_of, but no search_first/last_of, nor replace_first/last_of.
 
 This is just a few examples, the list goes on...
 
