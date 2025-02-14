@@ -1,7 +1,55 @@
 # algorithm
 Welcome to the algorithm wiki!
 
-Algorithm list:
+# About
+algorithm is an algorithm library extending and uniforming the standard library's algorithm collection, providing consistency and completeness.
+
+This library implements (or at least soon will) all algorithms missing from the standard library.
+
+This library is:
+
+- Single header only
+- No external dependency
+- Lightweight
+- ADL/namespace polution free
+- Entirely constexpr
+- Fully type restraint following the standard.
+- Consistently written, formatted, and conventionalized.
+
+# Motivation
+ 
+In C++ (as of C++23), we have copy_if, but no move_if.
+
+We have find_first/last, but no search_first/last, nor replace_first/last
+
+We have find_first/last_of, but no search_first/last_of, nor replace_first/last_of.
+
+This is just a few examples, the list goes on...
+
+# Contents:
+The list of algorithms implemented in this library are as follows:
+- copy_while
+- copy_if_while
+- copy_first_while
+- copy_first
+- copy_first_if_while
+- copy_first_if
+- copy_last_while
+- copy_last
+- copy_last_if_while
+- copy_last_if
+- copy_nth_while
+- copy_nth
+- copy_nth_if_while
+- copy_nth_if
+- copy_first_nth_while
+- copy_first_nth
+- copy_first_nth_if_while
+- copy_first_nth_if
+- copy_last_nth_while
+- copy_last_nth
+- copy_last_nth_if_while
+- copy_last_nth_if
 - move_while
 - move_if_while
 - move_if
@@ -25,25 +73,3 @@ Algorithm list:
 - move_last_nth
 - move_last_nth_if_while
 - move_last_nth_if
-- copy_while
-- copy_if_while
-- copy_first_while
-- copy_first
-- copy_first_if_while
-- copy_first_if
-- copy_last_while
-- copy_last
-- copy_last_if_while
-- copy_last_if
-- copy_nth_while
-- copy_nth
-- copy_nth_if_while
-- copy_nth_if
-- copy_first_nth_while
-- copy_first_nth
-- copy_first_nth_if_while
-- copy_first_nth_if
-- copy_last_nth_while
-- copy_last_nth
-- copy_last_nth_if_while
-- copy_last_nth_if
