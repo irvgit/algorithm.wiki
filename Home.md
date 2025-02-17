@@ -48,7 +48,6 @@ The list of algorithms currently implemented in this library are as follows:
 - copy_last_nth
 - copy_last_nth_if_while
 - copy_last_nth_if
-
 - move_while
 - move_if_while
 - move_if
@@ -72,7 +71,6 @@ The list of algorithms currently implemented in this library are as follows:
 - move_last_nth
 - move_last_nth_if_while
 - move_last_nth_if
-
 - move_if_noexcept_while
 - move_if_noexcept_if_while
 - move_if_noexcept_if
@@ -96,7 +94,6 @@ The list of algorithms currently implemented in this library are as follows:
 - move_if_noexcept_last_nth
 - move_if_noexcept_last_nth_if_while
 - move_if_noexcept_last_nth_if
-
 - replace_while
 - replace_if_while
 - replace_first_while
@@ -119,7 +116,6 @@ The list of algorithms currently implemented in this library are as follows:
 - replace_first_nth_if
 - replace_last_nth_if_while
 - replace_last_nth_if
-
 - replace_any_of_while
 - replace_any_of
 - replace_first_of_while
