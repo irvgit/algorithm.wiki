@@ -20,14 +20,12 @@ This library is:
  
 In C++ (as of C++23), there is copy_if, but no move_if.
 
-There is find_first/last, but no search_first/last, nor replace_first/last
-
-There is find_first/last_of, but no search_first/last_of, nor replace_first/last_of.
+There is find/find_last, find_first_of but no find_last_of, nor replace_first/last_of
 
 This is just a few examples, the list goes on...
 
 # Contents:
-The list of algorithms implemented in this library are as follows:
+The list of algorithms currently implemented in this library are as follows:
 - copy_while
 - copy_if_while
 - copy_first_while
@@ -96,3 +94,15 @@ The list of algorithms implemented in this library are as follows:
 - move_if_noexcept_last_nth
 - move_if_noexcept_last_nth_if_while
 - move_if_noexcept_last_nth_if
+- replace_any_of_while
+- replace_any_of
+- replace_first_of_while
+- replace_first_of
+- replace_last_of_while
+- replace_last_of
+- replace_nth_of_while
+- replace_nth_of
+- replace_first_nth_of_while
+- replace_first_nth_of
+- replace_last_nth_of_while
+- replace_last_nth_of
