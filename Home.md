@@ -18,9 +18,7 @@ This library is:
 
 # Motivation
  
-In C++ (as of C++23), there is copy_if, but no move_if.
-
-There is find/find_last, find_first_of but no find_last_of, nor replace_first/last_of
+In C++ (as of C++23), there is find/find_last, find_first_of but no find_last_of, nor replace_first/last_of.
 
 This is just a few examples, the list goes on...
 
