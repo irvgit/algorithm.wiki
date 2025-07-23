@@ -16,12 +16,6 @@ This library is:
 - Fully type restraint following the standard.
 - Consistently written, formatted, and conventionalized.
 
-# Motivation
- 
-In C++ (as of C++23), there is find/find_last, find_first_of but no find_last_of, nor replace_first/last_of.
-
-This is just a few examples, the list goes on...
-
 # Contents:
 The list of algorithms currently implemented in this library are as follows:
 - copy_while
